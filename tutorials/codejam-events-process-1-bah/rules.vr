@@ -1,0 +1,26 @@
+[VALIDATE_1]
+###Rule
+single-choice
+ 
+###Question
+What's the URL to access the SAP Business Accelerator Hub?
+
+###Match
+@stored-in-ims
+[ ] https://bah.sap.com
+[ ] https://hub.sap.com
+[ ] https://accelerators.sap.com
+[VALIDATE_1]
+
+[VALIDATE_4]
+###Rule
+single-choice
+ 
+###Question
+The Business Partner event above, will it be considered a data event or a notification event?
+
+###Match
+@stored-in-ims
+[ ] Data event
+[ ] Notification event
+[VALIDATE_4]

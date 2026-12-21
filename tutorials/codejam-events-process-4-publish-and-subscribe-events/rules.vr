@@ -1,0 +1,26 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which wildcard can you use to receive all events published by all CodeJam attendees in the following topic structure `default/sap.s4/S4D/ce/cust/ext/codejam/ZBUSINESSPARTNER/Created/v1/[SAPCommunityDisplayName]`?
+
+###Match
+@stored-in-ims
+[ ] Asterisk (*)
+[ ] Question mark (?)
+[ ] Exclamation mark (!)
+[VALIDATE_1]
+
+[VALIDATE_3]
+###Rule
+single-choice
+ 
+###Question
+What happens if a consumer that's subscribed to a topic directly, not connected to a queue, goes down/becomes unavailable and a message is published to a topic that we are interested?
+
+###Match
+@stored-in-ims
+[ ] The event will be stored and we will receive it once the consumer connects again
+[ ] The consumer will miss the event
+[VALIDATE_3]
