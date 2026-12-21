@@ -1,0 +1,32 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which type of variable is used to store supported languages?
+
+###Match
+@stored-in-ims
+[ ] Language variable
+[ ] Data Entity element "language"
+[ ] Translation variable
+[ ] App variable that is named as "language"
+[ ] Data variable that is named as "Preferences"
+[VALIDATE_4]
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+Which are the Events triggered from the Global canvas?
+
+###Match
+@stored-in-ims
+[ ] App Launched
+[ ] Set current language
+[ ] App variable 'darkMode' changed
+[ ] Data variable 'preference' changed
+[ ] Get record collection
+[ ] App variable 'language' changed
+[VALIDATE_7]

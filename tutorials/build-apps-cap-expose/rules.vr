@@ -1,0 +1,31 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+ 
+###Question
+Why do we need to create a destination for the CAP service?
+
+###Match
+@stored-in-ims
+[ ] So that SAP Build Apps can access the CAP service
+[ ] So that the CAP service can access other SAP BTP services
+[ ] So that the CAP service has the necessary information to start itself each day
+[ ] So that the cockpit is aware of the CAP service
+[VALIDATE_3]
+
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+Why does the destination need OAuth2UserTokenExchange authentication?
+
+###Match
+@stored-in-ims
+[ ] So that the CAP service knows which tenant is calling it
+[ ] So that the CAP service can read the service key
+[ ] So the CAP service can create a new OAuth2UserTokenExchange
+[ ] So that the CAP service knows who the user is who is calling the service
+[VALIDATE_4]

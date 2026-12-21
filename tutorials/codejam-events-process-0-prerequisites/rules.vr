@@ -1,0 +1,12 @@
+[VALIDATE_4]
+###Rule
+single-choice
+ 
+###Question
+Have you completed the prerequisites?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_4]

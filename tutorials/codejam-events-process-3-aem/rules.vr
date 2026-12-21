@@ -1,0 +1,25 @@
+[VALIDATE_1]
+###Rule
+single-choice
+ 
+###Question
+In an event-driven architecture, the publisher of the event needs to know all the systems that will consume the event. 
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+ 
+###Question
+In an event-driven architecture, an event broker is required to enable the communication between publishers and subscribers. 
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_2]

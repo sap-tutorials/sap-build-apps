@@ -1,0 +1,31 @@
+[VALIDATE_8]
+###Rule
+multiple-choice
+ 
+###Question
+What do you have to enable in order to connect with the backend (entities and functions)?
+
+###Match
+@stored-in-ims
+[ ] Data management
+[ ] BTP authentication
+[ ] Function connector
+[ ] Navigation
+[VALIDATE_8]
+
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+ 
+###Question
+Which flow function do you use to call a function defined in the backend?
+
+###Match
+@stored-in-ims
+[ ] Run function
+[ ] Start function
+[ ] Get function output
+[ ] Get output
+[ ] Execute cloud
+[VALIDATE_7]

@@ -1,0 +1,16 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+What are the 3 types of builds you can choose for your configuration?
+
+###Match
+@stored-in-ims
+[ ] MTAR
+[ ] SAP Build Work Zone
+[ ] iOS
+[ ] Kyma
+[ ] Android
+[VALIDATE_4]
+

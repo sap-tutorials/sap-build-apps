@@ -1,0 +1,32 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+In what tab do you set the width of a component?
+
+###Match
+@stored-in-ims
+[ ] Data tab
+[ ] Navigation tab
+[ ] Properties tab
+[ ] Style tab
+[ ] Layout tab
+[VALIDATE_4]
+
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+ 
+###Question
+Which formula function did you use to find a specific object within a list of objects, in this case, to find the object with the product ID for the current product of the Product Page, so you could get its average rating?
+
+###Match
+@stored-in-ims
+[ ] GET_RECORD
+[ ] FIND_BY_KEY
+[ ] FIND_RECORD
+[ ] SEARCH_KEY
+[ ] SEARCH_OBJECT
+[VALIDATE_5]

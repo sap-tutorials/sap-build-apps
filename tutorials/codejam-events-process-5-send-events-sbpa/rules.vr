@@ -1,0 +1,18 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which authentication schemes are available for a REST consumer?
+
+###Match
+@stored-in-ims
+[ ] None
+[ ] HTTP Basic
+[ ] HTTP Header
+[ ] OAuth 2.0 Client Credentials
+[ ] OAuth JWT
+[ ] Invisible
+[ ] AWS Signature Version 4
+[ ] Transparent
+[VALIDATE_4]

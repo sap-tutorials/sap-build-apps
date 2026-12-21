@@ -1,0 +1,49 @@
+[VALIDATE_9]
+###Rule
+multiple-choice
+ 
+###Question
+In the Manage Risks page, how does the page know whether the user is updating an existing risk or creating a new one?
+
+###Match
+@stored-in-ims
+[ ] By knowing the page that called it
+[ ] By checking if the RiskID page parameter was passed to it
+[ ] By checking the contents of the risk data variable
+[ ] By checking the contents of the mitigation data variable
+[ ] By keeping track in the action page variable
+[VALIDATE_9]
+
+
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+ 
+###Question
+When the app loads, logic is executed to tell if the user has read or write permission. How does the logic work?
+
+###Match
+@stored-in-ims
+[ ] The logic calls SAP BTP CLI to check the roles of the current user
+[ ] The logic checks the system.user variable to see what permissions they have
+[ ] The logic reads data and writes data and checks whether these operations were successful
+[ ] The logic calls the UAA service and makes a query about the current user
+[VALIDATE_6]
+
+
+
+[VALIDATE_12]
+###Rule
+multiple-choice
+ 
+###Question
+In order to edit a risk, a flow function is added to the Edit button's logic canvas. Which flow function?
+
+###Match
+@stored-in-ims
+[ ] Update record
+[ ] Open page
+[ ] Navigate back
+[ ] Replace record
+[VALIDATE_12]
