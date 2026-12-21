@@ -1,0 +1,34 @@
+[VALIDATE_8]
+###Rule
+single-choice
+ 
+###Question
+To what do you add flow functions so you can indicate what happens when a user takes an action, like clicking a button?
+
+###Match
+@stored-in-ims
+[ ] Data tab
+[ ] Navigation tab
+[ ] Auth tab
+[ ] Logic canvas
+[ ] Properties tab
+[ ] JavaScript tab
+[VALIDATE_8]
+
+
+[VALIDATE_9]
+###Rule
+single-choice
+ 
+###Question
+In order to be able to use destinations to call the SAP Build Process Automation APIs, what do you need to enable?
+
+###Match
+@stored-in-ims
+[ ] SAP BTP Integration Suite
+[ ] Debugging
+[ ] Navigation
+[ ] The logic pane
+[ ] Data variables
+[ ] SAP BTP authentication
+[VALIDATE_9]

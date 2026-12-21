@@ -1,0 +1,36 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+The app makes a connection to your S/4HANA system by retrieving which 2 OData entities?
+
+###Match
+@stored-in-ims
+[ ] A_BP
+[ ] A_BusinessPartner
+[ ] A_BusinessPartnerAddressUsage
+[ ] A_BusinessPartnerAddress
+[ ] A_BusinessPartnerUsage
+[VALIDATE_4]
+
+
+
+
+[VALIDATE_10]
+###Rule
+multiple-choice
+ 
+###Question
+The app you built has which 3 pages?
+
+###Match
+@stored-in-ims
+[ ] A page to add a business partner
+[ ] A page to display business partners
+[ ] A page to create/modify a business partner address
+[ ] A page to display all addresses for a specific business partner
+[ ] A page to delete a business partner
+[VALIDATE_10]
+
+

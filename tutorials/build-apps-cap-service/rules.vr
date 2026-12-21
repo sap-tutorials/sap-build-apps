@@ -1,0 +1,34 @@
+[VALIDATE_6]
+###Rule
+multiple-choice
+ 
+###Question
+To create the CAP service, you created which of the following?
+
+###Match
+@stored-in-ims
+[ ] Service
+[ ] App
+[ ] Data entities
+[ ] Sample data
+[ ] Roles
+[ ] Fiori app
+[VALIDATE_6]
+
+
+
+[VALIDATE_7]
+###Rule
+single-choice
+ 
+###Question
+To deploy your application, you must select an org and space after logging into what?
+
+###Match
+@stored-in-ims
+[ ] SAP BTP Integration Service
+[ ] Cloud Foundry
+[ ] SAP Build Apps
+[ ] SAP Business Application Studio
+[ ] SAP Application Service
+[VALIDATE_7]

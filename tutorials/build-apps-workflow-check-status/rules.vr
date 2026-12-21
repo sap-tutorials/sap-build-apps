@@ -1,0 +1,35 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+To store the information about all the process instances, you created what type of page variable?
+
+###Match
+@stored-in-ims
+[ ] List of texts
+[ ] List of objects
+[ ] List of lists
+[ ] List of dates
+[ ] List of UUIDs
+[VALIDATE_3]
+
+
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+In the formula for updating the status of the current process instance (after the user clicks the "Status" button), which 2 functions did you use?
+
+###Match
+@stored-in-ims
+[ ] SET_ITEM_AT, PLUCK
+[ ] SET_ITEM_AT, SET_KEY
+[ ] SET_KEY, FIND_BY_KEY
+[ ] SET_ITEM_AT, INDEX_OF
+[ ] SET_KEY, INDEX_OF
+[ ] COUNT, SET_KEY
+[VALIDATE_6]

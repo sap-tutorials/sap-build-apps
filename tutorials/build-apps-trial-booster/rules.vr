@@ -1,0 +1,17 @@
+[VALIDATE_3]
+###Rule
+single-choice
+ 
+###Question
+When running the booster for SAP Build Apps, for what do you have to create a password?
+
+###Match
+@stored-in-ims
+[ ] SAP Build
+[ ] SAP Build Apps
+[ ] SAP HANA admin
+[ ] Custom identity provider
+[ ] SAP BTP global account
+[ ] SAP BTP subaccount
+[VALIDATE_3]
+

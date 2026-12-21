@@ -1,0 +1,32 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+ 
+###Question
+On a detail page, what type of variable do you create to indicate a value that must be passed to the detail page (i.e., the ID of the item)?
+
+###Match
+@stored-in-ims
+[ ] App variable
+[ ] Page variable
+[ ] Page parameter
+[ ] Data variable
+[ ] Translation variable
+[VALIDATE_3]
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+What flow function do you add to define a custom event?
+
+###Match
+@stored-in-ims
+[ ] Create event
+[ ] Define event
+[ ] Get record collection
+[ ] Receive event
+[ ] Trigger event
+[VALIDATE_4]

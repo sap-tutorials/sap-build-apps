@@ -1,0 +1,34 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+ 
+###Question
+How do I open the component template editor if I want to add components or change the configuration of a composite component?
+
+###Match
+@stored-in-ims
+[ ] Double-click the composite component
+[ ] From the menu
+[ ] Open the Components
+[ ] Open the Marketplace
+[ ] Click button at bottom of Properties tab
+[ ] Go to Style tab
+[VALIDATE_3]
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+When installing components from the Marketplace, on what tab do they appear?
+
+###Match
+@stored-in-ims
+[ ] Core
+[ ] By Me
+[ ] Installed
+[VALIDATE_4]
+
+
+

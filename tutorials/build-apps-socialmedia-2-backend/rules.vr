@@ -1,0 +1,34 @@
+[VALIDATE_5]
+###Rule
+multiple-choice
+ 
+###Question
+What are the first 3 tabs of the Visual Cloud Functions (backend)?
+
+
+###Match
+@stored-in-ims
+[ ] Entities
+[ ] APIs
+[ ] Functions
+[ ] Logic
+[ ] Properties
+[ ] Deployments
+[VALIDATE_5]
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+ 
+###Question
+How do you specify the return value of a function (2 correct answers)?
+
+###Match
+@stored-in-ims
+[ ] Defining an API
+[ ] Using the function template editor
+[ ] Defining an output object and its formula
+[ ] Writing JSON
+[ ] Writing JavaScript
+[VALIDATE_4]
